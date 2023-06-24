@@ -52,8 +52,8 @@ O aspecto visual do jogo será em 2D. As artes utilizadas serão feitas em pixel
 
 **Momodora: Reverie Under the Moonlight**  
 
-![Momodora](/uploads/ba5fc2899a0d24b2e7d4f43aa53c9bcb/Momodora.jpg)  
-Com um design 2D simples e refinado Momodora alcançou incríveis 317,757 cópias vendidas na Steam (https://goo.gl/Gavjeq ). Momodora alcançou nota 76 no Metacritics (https://goo.gl/1xA2Py ). Possui uma boa jogabilidade de ação (combos e dodges), opções de dificuldade para todos os estilo de jogadores -desde apaixonados pela história até jogadores Hardcores e batalhas de chefes com padrões desafiadores e em grande escala.
+![Momodora](https://github.com/rrodrigosa/ChromGame/assets/30303296/b10abb1b-c689-4a88-9cbc-e3acb276d558)  
+Com um design 2D simples e refinado Momodora alcançou incríveis 317,757 cópias vendidas na Steam (https://goo.gl/Gavjeq). Momodora alcançou nota 76 no Metacritics (https://goo.gl/1xA2Py). Possui uma boa jogabilidade de ação (combos e dodges), opções de dificuldade para todos os estilo de jogadores -desde apaixonados pela história até jogadores Hardcores e batalhas de chefes com padrões desafiadores e em grande escala.
 
 ![maxresdefault](/uploads/147fecf4730ddf887715fb26e679d72c/maxresdefault.jpg)
 
