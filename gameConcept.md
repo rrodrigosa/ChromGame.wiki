@@ -61,7 +61,7 @@ Com um design 2D simples e refinado Momodora alcançou incríveis 317,757 cópia
 
 ![466211-flynnsonofcrimson](https://github.com/rrodrigosa/ChromGame/assets/30303296/5fdf1ddf-8c73-491e-999a-e6eedbeeacce)
 
-Com arte 2D mais refinada e trabalhada em sombras leves, Flynn conseguiu um total de 2,455 Backers no Kickstarter ( https://goo.gl/sXNwCh ) arrecadando um total de US$ 63,218. Ainda não possui pontuação no review da Metacritics.
+Com arte 2D mais refinada e trabalhada em sombras leves, Flynn conseguiu um total de 2,455 Backers no Kickstarter (https://goo.gl/sXNwCh) arrecadando um total de US$ 63,218. Ainda não possui pontuação no review da Metacritics.
 
 ![maxresdefault__1_](https://github.com/rrodrigosa/ChromGame/assets/30303296/582f77c0-9029-4d84-8e90-a4ed470340cd)
 
