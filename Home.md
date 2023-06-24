@@ -26,6 +26,6 @@ Welcome to the ChromGame wiki!
 
 ---
 **Extras**  
-[Como melhorar a performance das artes no jogo](Como melhorar a performance das artes no jogo)
+[Como melhorar a performance das artes no jogo](Como-melhorar-a-performance-das-artes-no-jogo)
 
 [Anotações](anotacoes)
