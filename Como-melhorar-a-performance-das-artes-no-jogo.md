@@ -19,7 +19,7 @@
 - Na hora de salvar, como estamos usando pixel art, dê preferência a png-8, ele é muito mais leve, e não é um formato "lossy", o que significa que não há perda de qualidade (e sim, jpeg mesmo colocando em qualidade máxima sofre com perdas de qualidade).  
 - Png-8 possui um limite de 256 cores (o alpha conta, então são 255 cores + o alpha caso esteja sendo usado [alpha é transparência]) o que não é um problema, pois estamos usando pixel art e é muito difícil de usar mais de 256 cores em uma sprite.  
 - Para otimizar o tamanho e a qualidade vá em File>Save For Web, e use estas configurações:  
-![a3ae2c13-b697-49dd-a212-bd0d5ecbd1fb](/uploads/e8cf4b79ae30c56961af5a6ba34743f8/a3ae2c13-b697-49dd-a212-bd0d5ecbd1fb.jpg)  
+![a3ae2c13-b697-49dd-a212-bd0d5ecbd1fb](https://github.com/rrodrigosa/ChromGame/assets/30303296/5790878b-070f-49ee-a47e-223fc9a768ef)  
 - Alterar o numero máximo de cores não influencia no tamanho se você estiver usando menos que o máximo. Exemplo: se você está usando 100 cores, colocar o máximo como 256, ou 128, não irá mudar o tamanho. O tamanho só será alterado se você colocar o máximo para ser menor que as 100 cores usadas, como 64, ou 32, isto irá tirar cores da imagem, fazendo-a ser menor. Então pode deixar no 256 mesmo que não tem problema. Pois queremos usar todas as cores que foram usadas na pixel art criada, se os artistas quisessem menos cores eles teriam feito uma escolha melhor na paleta de cores na hora da criação da sprite.  
 - "Web Snap" TEM QUE ESTAR EM 0%, caso contrário a imagem terá suas cores arredondadas para cores de Web. Somente browsers super antigos não suportam todo o espectro do sRGB, os atuais suportam tranquilo. Então essa função só servirá para tornar a imagem feia e com perda de cores.  
 - Deixar a caixa "Interlaced" desmarcada, ou seja, deixá-la em Progressive.  
@@ -32,5 +32,6 @@
 - Estamos usando gifs no lugar de spritesheets para fazer as animações. é mais facil de trabalhar pois o gamemaker ja se encarrega de transformar gifs em animações.  
 - Os gifs são mais pesados do que uma sprite sheet bonitinha em png-8. E não sei como o gamemaker trabalha por trás das cortinas com gifs, então não sei o quão ideal para a performance os gifs são em relação aos png-8, mas não deve causar uma difirença muito grande, então não tem problema usar gifs para as animações.  
 - As configurações de gif são essas:  
-![80eeae5244b8ebc29cd29db162c9fce0](/uploads/d8f4abceb0d66dd10c3e48ccf19fa866/80eeae5244b8ebc29cd29db162c9fce0.png)  
+![80eeae5244b8ebc29cd29db162c9fce0](https://github.com/rrodrigosa/ChromGame/assets/30303296/3fae2fd1-800e-49e3-8dfc-2977ca09e1cc)  
+
 - É necessário deixar a opção "Lossy" em 0% para não houver perda de qualidade. O resto é idêntico ao png-8.  
