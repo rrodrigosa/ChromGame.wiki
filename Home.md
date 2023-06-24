@@ -1,7 +1,7 @@
 Welcome to the ChromGame wiki!
 
 **Padrões**  
-[Nome dos arquivos][Nome dos arquivos]
+[Nome dos arquivos][NomeDosArquivos]
 
 **Lore**  
 [Roteiro](roteiro)
