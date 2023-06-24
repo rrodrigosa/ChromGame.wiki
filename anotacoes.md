@@ -6,6 +6,6 @@ Obs: fazer a room da luta contra o boss com poucos ou sem desníveis assim fica 
 
 ### Gameplay
 - Deixar a flecha com metade do dano de um ataque de espada. (momodorra faz assim, 3 ataques de espada = 6 flechas)
-- Flechas não impurram ou stunam os inimigos, apenas a espada.
+- Flechas não empurram ou stunam os inimigos, apenas a espada.
 - Implementar buffers de input do usuário
 - Implementar as gramas se mecherem ao jogador passar em cima
