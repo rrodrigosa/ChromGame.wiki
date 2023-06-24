@@ -55,16 +55,15 @@ O aspecto visual do jogo será em 2D. As artes utilizadas serão feitas em pixel
 ![Momodora](https://github.com/rrodrigosa/ChromGame/assets/30303296/b10abb1b-c689-4a88-9cbc-e3acb276d558)  
 Com um design 2D simples e refinado Momodora alcançou incríveis 317,757 cópias vendidas na Steam (https://goo.gl/Gavjeq). Momodora alcançou nota 76 no Metacritics (https://goo.gl/1xA2Py). Possui uma boa jogabilidade de ação (combos e dodges), opções de dificuldade para todos os estilo de jogadores -desde apaixonados pela história até jogadores Hardcores e batalhas de chefes com padrões desafiadores e em grande escala.
 
-![maxresdefault](/uploads/147fecf4730ddf887715fb26e679d72c/maxresdefault.jpg)
-
+![maxresdefault](https://github.com/rrodrigosa/ChromGame/assets/30303296/378b437e-13a3-4fb7-bd3e-ea2c14d0eba7)
 
 **Flynn: Son of Crimson**  
 
-![466211-flynnsonofcrimson](/uploads/e37c432bac33c91708f7a1e57c6f27cd/466211-flynnsonofcrimson.jpg)
+![466211-flynnsonofcrimson](https://github.com/rrodrigosa/ChromGame/assets/30303296/5fdf1ddf-8c73-491e-999a-e6eedbeeacce)
 
 Com arte 2D mais refinada e trabalhada em sombras leves, Flynn conseguiu um total de 2,455 Backers no Kickstarter ( https://goo.gl/sXNwCh ) arrecadando um total de US$ 63,218. Ainda não possui pontuação no review da Metacritics.
 
-![maxresdefault__1_](/uploads/3bd34dcdcbace257d4f5c8fd75631a43/maxresdefault__1_.jpg)
+![maxresdefault__1_](https://github.com/rrodrigosa/ChromGame/assets/30303296/582f77c0-9029-4d84-8e90-a4ed470340cd)
 
 ## **9. Análise de Mercado**
 O jogo será oferecido em mídia digital por ser menos custoso para produzir como mais fácil para que o jogo seja disponibilizado no mercado. De acordo com o “The NPD Group”, há algum tempo que esse tipo de mídia já é uma opção mais comum de compra no mercado de jogos, sendo que desde 2013 o número de vendas de mídias digitais passou o número de vendas de mídias físicas.  
